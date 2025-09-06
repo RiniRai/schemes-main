@@ -1,0 +1,36 @@
+{
+  "welcome": "मायस्कीम में आपका स्वागत है",
+  "search_placeholder": "योजना का नाम दर्ज करें...",
+  "all_schemes": "सभी योजनाएं",
+  "explore_schemes":"योजनाओं को खोजें",
+  "total_schemes":"कुल योजनाएँ",
+  "central_schemes":"केंद्रीय योजनाएँ",
+  "state_schemes":"राज्य योजनाएँ",
+  "search_results":"खोज परिणाम",
+  "explore_schemes by category":"श्रेणी के अनुसार योजनाओं को खोजें",
+  "Do_you belong to BPL category?":"क्या आप बीपीएल श्रेणी के अंतर्गत आते हैं?",
+  "yes":"हाँ",
+  "no":"नहीं",
+  "next→":"आगे",
+  "skip to Results":"परिणाम पर जाएँ",
+  "back":"वापस",
+  "Submit →":"जमा करें",
+  "annual income of your family":"आपके परिवार की वार्षिक आय क्या है?",
+  "What is your parent / guardian's annual income?":"आपके माता-पिता/अभिभावक की वार्षिक आय क्या है?",
+  "eligible_schemes": "पात्र योजनाएं",
+  "no_eligible_schemes": "आपकी जानकारी के आधार पर कोई पात्र योजना नहीं मिली।",
+  "go_back": "वापस जाएं",
+  "No eligible schemes found based on your input":"आपकी जानकारी के आधार पर कोई पात्र योजना नहीं मिली",
+  "Tell us about yourself, you are a...": "अपने बारे में बताएं",
+ "*Please select your area of residence" :"*कृपया अपने निवास क्षेत्र का चयन करें",
+ "*You belong to...":"आप किस श्रेणी से संबंधित हैं?",
+ "state":"राज्य",
+ "central":"केंद्रीय",
+ "general":"सामान्य",
+ "Other backward class(OBC)":"OBC",
+ "scheduled class(SC)":"SC",
+ "Scheduled Tribe(ST)":"ST"
+
+}
+
+

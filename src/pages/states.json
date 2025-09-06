@@ -1,0 +1,21 @@
+[
+  {
+    "id": 1,
+    "name": "Delhi",
+    "image": "/images/delhi.jpg",
+    "state":"delhi",
+    "schemes": [
+      { "id": 101, "name": "Delhi Health Scheme", "description": "Free health check-ups." },
+      { "id": 102, "name": "Mukhyamantri Tirth Yatra Yojana", "description": "Pilgrimage scheme for senior citizens." }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Uttar Pradesh",
+    "image": "/images/up.jpg",
+    "state":"delhi",
+    "schemes": [
+      { "id": 201, "name": "UP Pension Scheme", "description": "Financial support for the elderly." }
+    ]
+  }
+]

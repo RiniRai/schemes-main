@@ -1,0 +1,8 @@
+{
+  "schemes": [
+    { "id": 1, "title": "Ayushman Bharat", "category": "Central", "state": "All", "location": "Delhi", "benefits": "Health" },
+    { "id": 2, "title": "Pradhan Mantri Matru Vandana Yojana", "category": "Central", "state": "All", "location": "Mumbai", "benefits": "Maternity" },
+    { "id": 3, "title": "ICDS", "category": "State", "state": "Bihar", "location": "Bihar", "benefits": "Child Nutrition" }
+    
+  ]
+}

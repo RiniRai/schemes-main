@@ -1,0 +1,41 @@
+[
+  {
+    "name": "Ayushman Bharat",
+    "category": "Healthcare",
+    "description": "A flagship scheme for health insurance up to 5 lakh.",
+    "state":"Delhi"
+  },
+  {
+    "name": "PM Matru Vandana Yojana",
+    "category": "Women",
+    "description": "Maternity benefits scheme for pregnant and lactating women.",
+    "state":"Central"
+  },
+  
+  {
+    "name": "Ayushman Bharat",
+    "bplRequired": true,
+    "maxIncome": 300000,
+    "category": "all",
+    "description": "Provides free treatment up to ₹5 lakh for BPL families.",
+    "state":"uttar-pradesh"
+  },
+  {
+    "name": "State Health Insurance",
+    "bplRequired": false,
+    "maxIncome": 500000,
+    "category": "obc",
+    "description": "Covers hospital expenses for OBC families under ₹5 lakh.",
+    "state":"uttar-pradesh"
+  },
+  {
+    "name": "Elderly Care Yojana",
+    "bplRequired": false,
+    "maxIncome": 1000000,
+    "category": "all",
+    "description": "Health benefits for citizens above 60 years of age.",
+    "state":"uttar-pradesh"
+  }
+]
+
+
